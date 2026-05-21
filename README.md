@@ -1,16 +1,48 @@
-# React + Vite
+# StudyFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+StudyFlow is a modern flashcard learning platform built using React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Login System
+- Dynamic User Dashboard
+- Flashcard CRUD Operations
+- Live Flashcard Search
+- Study Statistics Tracking
+- Responsive UI Design
+- LocalStorage Data Persistence
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- React Router DOM
+- JavaScript
+- LocalStorage
 
-## Expanding the ESLint configuration
+## How to Run the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies
+
+npm install
+
+2. Start development server
+
+npm run dev
+
+3. Open browser
+
+http://localhost:5173
+
+## Project Structure
+
+src/pages:
+- Home.jsx
+- Flashcards.jsx
+- Login.jsx
+- Stats.jsx
+
+## Author
+
+StudyFlow Project
